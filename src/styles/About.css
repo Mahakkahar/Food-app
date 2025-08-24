@@ -1,214 +1,117 @@
-/*
-body {
-    margin: 0;
-    font-family: 'Poppins', sans-serif;
-    color: #ffffff;
-} 
-
-.about-page {
-    margin-top: 80px; 
-}
-
-
-header {
-    position: fixed;
-    top: 0;
-    width: 100%;
-    z-index: 1000;
-    background-color: #222;
-    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.5);
-}
-
-
+/* General Styling */
 section {
     padding: 60px 20px;
     text-align: center;
-    background-color: #1c1c1c;
-    border-bottom: 1px solid #333;
-}
-
-section h1, section h2 {
-    font-size: 2.5rem;
-    color: #f5a623;
-    margin-bottom: 20px;
-    text-transform: uppercase;
-}
-
-section p {
-    font-size: 1.2rem;
-    line-height: 1.6;
-    max-width: 800px;
+  }
+  
+  .content {
+    max-width: 900px;
     margin: 0 auto;
-}
-
-
-.intro-section {
-    background-image: url('../assets/about/about-1.jpg'); 
-    background-size: cover;
-    background-position: center;
-    color: #fff;
+  }
+  
+  /* Intro Section */
+  .intro-section {
+    background: linear-gradient(135deg, #ffafbd, #ffc3a0);
+    color: #333;
     padding: 100px 20px;
-}
-
-.intro-section h1 {
-    font-size: 3rem;
-    color: #f5a623;
-}
-
-.intro-section p {
-    background: rgba(0, 0, 0, 0.7);
-    padding: 20px;
+    border-radius: 12px;
+  }
+  
+  .intro-section h1 {
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+    color: #222;
+  }
+  
+  .intro-section p {
+    font-size: 1.1rem;
+    line-height: 1.7;
+  }
+  
+  .highlight {
+    font-weight: bold;
+    color: #e63946;
+  }
+  
+  /* Mission & Vision */
+  .mission-section {
+    background: #f1f1f1;
     border-radius: 10px;
-}
-
-
-.mission-section, .vision-section {
-    background-color: #222;
-}
-
-
-.team-section {
-    background-color: #2a2a2a;
-}
-
-.team-section .team-members {
+    margin: 40px auto;
+    padding: 50px 20px;
+  }
+  
+  .vision-section {
+    background: #fff3e6;
+    border-radius: 10px;
+    margin: 40px auto;
+    padding: 50px 20px;
+  }
+  
+  /* Team Section */
+  .team-section {
+    background: #f9fafb;
+    padding: 70px 20px;
+  }
+  
+  .team-members {
     display: flex;
     justify-content: center;
     gap: 40px;
     flex-wrap: wrap;
-    margin-top: 20px;
-}
-
-.team-member {
-    background: #333;
-    padding: 20px;
-    border-radius: 10px;
-    text-align: center;
-    width: 250px;
-    transition: transform 0.3s ease;
-}
-
-.team-member:hover {
-    transform: translateY(-10px);
-    background: #f5a623;
-    color: #1c1c1c;
-}
-
-.team-icon {
-    color: #f5a623;
-    margin-bottom: 15px;
-}
-
-
-.contact-section {
-    background-color: #1c1c1c;
-}
-
-.contact-btn {
-    display: inline-block;
-    margin-top: 20px;
-    padding: 10px 30px;
-    color: #fff;
-    background-color: #f5a623;
-    text-decoration: none;
-    font-size: 1.2rem;
-    border-radius: 5px;
-    transition: background 0.3s ease;
-}
-
-.contact-btn:hover {
-    background-color: #d48818;
-}
-
-
-@media (max-width: 768px) {
-    .team-members {
-        flex-direction: column;
-        align-items: center;
-    }
-}
-*/
-
-.about-page {
-
-    font-family: 'Arial', sans-serif;
-    color: #333;
-    line-height: 1.6;
-}
-
-h1, h2 {
-    margin-top: 55px;
-    text-align: center;
-    color: #c6c320;
-    margin-bottom: 20px;
-}
-
-.content {
-    max-width: 800px;
-    margin: 0 auto;
-    padding: 20px;
-    text-align: center;
-}
-
-.intro-section, .team-section {
-      background-image: url('../assets/about/about-1.jpg'); 
-    background-color: #f9f9f9;
-    padding: 50px 20px;
-}
-
-.mission-section, .vision-section {
-    background-color: #ffffff;
-    padding: 50px 20px;
-    border-top: 1px solid #ddd;
-    border-bottom: 1px solid #ddd;
-}
-
-.team-members {
-    display: flex;
-    justify-content: center;
-    gap: 30px;
     margin-top: 30px;
-}
-
-.team-member {
-    text-align: center;
-    max-width: 200px;
-}
-
-.team-icon {
-    color: #c6c320;
-    margin-bottom: 10px;
-}
-
-h3 {
-    font-size: 1.2rem;
-    margin: 5px 0;
+  }
+  
+  .team-member {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    width: 220px;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+  
+  .team-member:hover {
+    transform: translateY(-8px);
+    box-shadow: 0px 6px 16px rgba(0,0,0,0.15);
+  }
+  
+  .team-icon {
+    color: #ff6f61;
+    margin-bottom: 15px;
+  }
+  
+  .team-member h3 {
+    margin: 10px 0;
     color: #333;
-}
-
-p {
-    font-size: 1rem;
+  }
+  
+  .team-member p {
     color: #777;
-}
-
-.contact-section {
-    text-align: center;
-    padding: 50px 20px;
-    background-color: #ffffff;
-    border-top: 1px solid #ddd;
-}
-
-.contact-btn {
-    display: inline-block;
-    padding: 10px 20px;
-    font-size: 1.2rem;
+  }
+  
+  /* Contact Section */
+  .contact-section {
+    background: linear-gradient(135deg, #89f7fe, #66a6ff);
     color: #fff;
-    background-color: #4CAF50;
-    border-radius: 5px;
+    padding: 80px 20px;
+    border-radius: 12px;
+  }
+  
+  .contact-btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 25px;
+    background: #fff;
+    color: #333;
+    border-radius: 25px;
+    font-weight: bold;
     text-decoration: none;
-    transition: background-color 0.3s ease;
-}
-
-.contact-btn:hover {
-    background-color: #c6c320;
-}
+    transition: 0.3s;
+  }
+  
+  .contact-btn:hover {
+    background: #333;
+    color: #fff;
+  }
+  
