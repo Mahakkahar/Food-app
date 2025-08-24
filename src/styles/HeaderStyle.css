@@ -1,0 +1,115 @@
+/* Header CSS */
+header .navbar {
+    position: fixed;
+    width: 100%;
+    background-color:rgb(7, 1, 1) ;
+    z-index: 1000;
+    transition: all 15ms ease-in-out;
+}
+
+
+header .logo img {
+    width: auto;
+    max-width: inherit;
+    max-height: 80px;
+}
+
+header .nav-link {
+    display: inline-flex;
+    justify-content: center;
+    color: white;
+    padding: 0 1rem !important;
+    font-size: 1.125rem;
+    font-weight: 500;
+    font-family: var(--oswald-font);
+    text-transform: uppercase;
+    transition: all 15ms ease-in-out;
+}
+
+header .nav-link:hover {
+    color: yellow;
+}
+
+header .cart {
+    position: relative;
+    top: -0.4375rem;
+}
+
+header .roundpoint {
+    width: 14px;
+    height: 14px;
+    background: red;
+    border-radius: 50%;
+    color: white;
+    font-size: 8px;
+    line-height: 16px;
+    text-align: center;
+    position: absolute;
+    top: 3.2px;
+    right: -8px;
+}
+
+/* Hamburger Icon
+header .navbar-toggler {
+    display: none;
+    background-color: transparent;
+    border: none;
+    color: white;
+    font-size: 1.5rem;
+} */
+
+/* Media Query */
+@media (max-width: 992px) {
+    header .navbar {
+        background-color: white;
+        color: black;
+    }
+
+    /* Navbar links adjustment on small screens */
+    header .nav-link {
+        display: none; /* Hide menu links by default */
+        color: black;
+        padding: 1rem !important;
+    }
+
+    /* Make the navbar links display on toggle 
+    header .navbar-toggler {
+        display: block;
+        font-size: 1.5rem;
+        color: #333;
+    }
+
+    /* header .navbar.toggled .nav-link {
+        display: block; /* Show menu when toggled 
+        padding: 1rem;
+        font-size: 1rem;
+        text-align: center;
+    } 
+
+    /* Add a toggle effect for the menu */
+    /* header .navbar.toggled {
+        background-color: rgb(125, 6, 6);
+    } */
+
+    /* Adjust the cart icon position for mobile */
+    header .cart {
+        top: 0;
+        right: 0;
+    }
+
+    /* Hamburger menu icon style */
+    header .navbar-toggler-icon {
+        background-color: white;
+    }
+}
+
+/* Add a transition effect when opening the menu */
+header .navbar.toggled .nav-link {
+    display: block;
+    transition: transform 0.3s ease-out;
+}
+
+/* For small screens, navbar links are stacked vertically when menu is toggled */
+header .navbar.toggled .nav-link {
+    transform: translateY(0);
+}
